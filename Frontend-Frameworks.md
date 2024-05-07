@@ -14,8 +14,7 @@
 
 The answer to whether we should use frameworks is a simple yes. They offer a multitude of beneficial features that greatly enhance the development process, even if mastering them presents initial challenges. Moreover, acquiring proficiency in frameworks proves advantageous for future career opportunities, as they are widely utilized in the industry.
 
-## What Framework should we use? 
-
+## What Frameworks are there?
 We examine the four of the largest and most commonly used JavaScript frameworks.
 
 ### React: 
@@ -88,3 +87,11 @@ Vue is frequently mentioned alongside Angular, though it's commonly regarded as 
     community-driven solutions.
 
 78.7k Github stars
+
+## What Framework should we use?
+
+- Despite its popularity among users, Svelte's limited adoption and smaller ecosystem may pose challenges for broader application development. 
+- Due to our preference for regular JavaScript, Angular's default pairing with TypeScript doesn't align with our preferences. 
+- Vue's popularity and intuitive syntax make it an attractive option, however, its smaller community and ecosystem compared to other frameworks might 
+  pose challenges for it's comprehensive support 
+- React's widespread adoption and prevalence in JavaScript development offer significant career benefits for those experienced with it. Despite its initial learning curve, the wealth of tutorials and supportive community make working with React quite manageable.
