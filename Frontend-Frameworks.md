@@ -94,4 +94,6 @@ Vue is frequently mentioned alongside Angular, though it's commonly regarded as 
 - Due to our preference for regular JavaScript, Angular's default pairing with TypeScript doesn't align with our preferences. 
 - Vue's popularity and intuitive syntax make it an attractive option, however, its smaller community and ecosystem compared to other frameworks might 
   pose challenges for it's comprehensive support 
-- React's widespread adoption and prevalence in JavaScript development offer significant career benefits for those experienced with it. Despite its initial learning curve, the wealth of tutorials and supportive community make working with React quite manageable.
+- React's widespread adoption and prevalence in JavaScript development offer significant career benefits for those experienced with it. Despite its 
+  initial learning curve, the wealth of tutorials and supportive community make working with React quite manageable. That's why we should consider React 
+  as our framework of choice.
