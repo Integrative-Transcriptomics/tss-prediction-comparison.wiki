@@ -1,6 +1,5 @@
- ##  Should we use a Framework? 
- ### What is the difference between a framework and a normal library?
- #### Control flow
+## What is the difference between a framework and a normal library?
+#### Control flow
 
 A framework dictates the control flow. Code is written to fit within the structure of the framework. A library offers specific functionality that the user incorporates in his own program.
 
@@ -11,6 +10,7 @@ The framework provides the general structure of an application and the developer
 #### Flexibility
 Frameworks are less flexible because they tend to enforce their own design patterns and conventions. Meanwhile multiple libraries can be used at the same time without compatability issues.
 
+##  Should we use a Framework? 
 ### No: 
 
 - Adopting a new framework entails a learning curve, potentially complicating tasks that could be simpler initially without it.
