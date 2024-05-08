@@ -8,7 +8,7 @@ A framework dictates the control flow. Code is written to fit within the structu
 
 The framework provides the general structure of an application and the developer "fills in the gaps" while the developer using a library dictates how and when to use its functionality theirself.
 
-#### Flexibility: 
+#### Flexibility
 Frameworks are less flexible because they tend to enforce their own design patterns and conventions. Meanwhile multiple libraries can be used at the same time without compatability issues.
 
 ### No: 
