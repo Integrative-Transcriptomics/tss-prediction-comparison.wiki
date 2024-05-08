@@ -1,8 +1,8 @@
  ##  Should we use a Framework? 
- #### What is the difference between a framework and a normal library?
-  ##### Control flow: A framework dictates the control flow. Code is written to fit within the structure of the framework. A library offers specific functionality that the user incorporates in his own program.
-  ##### Inversion of Control: The framework provides the general structure of an application and the developer "fills in the gaps" while the developer using a library dictates how and when to use its functionality theirself.
-  ##### Flexibility: Frameworks are less flexible because they tend to enforce their own design patterns and conventions. Meanwhile multiple libraries can be used at the same time without compatability issues.
+ ### What is the difference between a framework and a normal library?
+ ### Control flow: A framework dictates the control flow. Code is written to fit within the structure of the framework. A library offers specific functionality that the user incorporates in his own program.
+ ### Inversion of Control: The framework provides the general structure of an application and the developer "fills in the gaps" while the developer using a library dictates how and when to use its functionality theirself.
+ ### Flexibility: Frameworks are less flexible because they tend to enforce their own design patterns and conventions. Meanwhile multiple libraries can be used at the same time without compatability issues.
 
 ### No: 
 
