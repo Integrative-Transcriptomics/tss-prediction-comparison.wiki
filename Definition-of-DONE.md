@@ -23,3 +23,5 @@
 
 * Developers: Readme stating what each script is doing to provide an overview in the file structure
 
+* Content: The Wiki should also provide a collection of important information relevant for the following weeks. Each entry should be proofread by at least two other members of the team, to ensure that the information is concise and correct.  
+
