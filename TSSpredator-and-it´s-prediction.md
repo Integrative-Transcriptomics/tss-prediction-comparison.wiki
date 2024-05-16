@@ -4,13 +4,29 @@ The TSSpredator tool is an advanced method designed to predict transcription sta
 
 # Input for TSSpredator
 
-Two cDNA libraries for each strain:
+- Genome FASTA Datei -> Enthält die genomische Sequenz des untersuchten Organismus.
+   - Format: FASTA
 
-- One from untreated total RNA (TEX-).
-- One treated with terminator exonuclease (TEX+), which enriches primary transcripts by degrading processed RNAs with a 5'-mono-phosphate.
+- Genom-Annotationsdatei -> Enthält Annotationen der Gene im Genom.
+   - Format: GFF oder GTF
 
--> TSSpredator needs so-called wiggle or graph files in order to predict TSS from RNAseq data.
+- RNA-seq-Datei (Wiggle Dateien) -> Enthalten die RNA-seq Daten, die die Höhe des Transkripts entlang des Genoms darstellen.
+   - Format: WIG oder GR
 
+- Multiple-Alignment-Datei (optional) -> Enthält das multiple Alignment der Genome, wenn mehrere Stämme/Arten verglichen werden.
+   - Format: XMFA (progressive Mauve)
+
+# How does TSSpredator predict TSS positions?
+The first step in TSS detection involves examining the RNA-seq expression graphs to locate positions where a significant number of reads begin. For each position \(i\) in the expression graph, the algorithm calculates the difference in expression between position \(i\) and position \(i-1\) $$e(i)-e(i-1).$$ Additionally, the fold change in expression $$e(i)/e(i-1)$$ is computed. These calculations help identify abrupt increases in read density, which are indicative of potential TSS.
+
+To distinguish primary transcripts from processed RNA, an enrichment factor is calculated by comparing the expression in treated and untreated samples $$e_{\text{treated}}(i) / e_{\text{untreated}}(i).$$ Positions with values exceeding predefined thresholds for these metrics are marked as TSS candidates. If a TSS candidate is detected in at least one condition, the thresholds are relaxed for other conditions to increase sensitivity.
+
+
+Once potential TSS are identified, TSSpredator applies several filtering and clustering steps. TSS candidates not found in both replicates of a condition within one nucleotide position are discarded. Remaining candidates are clustered if they are in close proximity, keeping only the candidate with the highest expression within each cluster.
+
+The identified TSS are then mapped to a "SuperGenome," a composite coordinate system created from a whole-genome alignment of different strains. This mapping facilitates the comparison of TSS across different strains or conditions. Each TSS is characterized based on its genomic context, such as whether it is a primary or secondary TSS for a gene, internal, antisense, or an orphan TSS (For explanation look at the "Result" paragraph in this wiki entry.)
+
+The final output includes a comprehensive annotation of TSS, detailing their classification and enrichment across different conditions.
 
 
 # Output of TSSpredator
