@@ -3,4 +3,8 @@
 
 - Data types that are going to be needed: wiggle-File
 
-- Components that are needed for file input:
+- Components that are needed for file input: 
+  - button for opening another condition tab with number n+1
+  - button for opening users explorer
+  - button enabling user to write 
+  - button that redirects user to the next page
