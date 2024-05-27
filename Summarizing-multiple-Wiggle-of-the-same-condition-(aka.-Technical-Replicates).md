@@ -9,11 +9,11 @@ Since our wiggle files are parsed to pandas DataFrames before any further proces
 ### Naive approach
 
 - creating new DataFrame
-- each value for a corresponding position x is mean/median of values of position x in technical replicas
+- each value of a corresponding position x is median of values of position x in technical replicas
 
 ## Summarizing different conditions
 
 ### Naive approach
 
 - creating new DataFrame
-- each value for a corresponding position x is mean/median of values of position x in technical replicas
+- each value of a corresponding position x is mean/median of values of position x in technical replicas
