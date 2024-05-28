@@ -24,11 +24,11 @@ This score is very simple and how many standard deviations a data point is away 
 **Pro:** Works well for high dimensional data with complex dependencies, effective for small sample sizes.\
 **Con:** can fail on very noisy data, computationally more intensive
 
-## Step 2:
+## Step 2: Finding the TSS
 This step involves detecting where in these areas exactly a TSS could be located. There are multiple strategies that could be taken for detection of TSS. The simplest solution would be to always pick the first value in the anomalous region. This approach has the benefit of simplicity, but heavily relies on the accuracy of the previous algorithm, something they might not be designed for. \
 A more involved approach would be to calculate the derivative of the graph and find the points of the steepest increase inside the previously defined areas. This has the benefit of being able to find secondary TSS sites, aswell as giving additional security over just relying on the previous algorithms prediction. The drawback is that such a method could generate false positives that would later on be needed to be filtered out.
 
-## Step 3:
+## Step 3: Scoring the TSS
 Scoring of TSS sites and filtering for likely hits. In this step, potential TSS found by the previous pipeline need to be evaluated.\
 As the previous steps might produce false positives, we need another step to know how certain we can be that a previously predicted TSS is actually significantly different. \
 Such a method could be done in multiple ways. The simplest solution would be to calculate a score based upon the steepness of the derivative increase, along with a significance score of the difference to the background noise based upon the prediction method from step 1.\
