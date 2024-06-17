@@ -12,7 +12,8 @@ Yarn can be installed via npm (which comes with Node.js):
 ## 2. **Install Dependencies**
 Navigate to your project directory and install the necessary dependencies. 
 
-You need to install this where your package.json file is:
+You need to install this where your package.json file is.
+In our case this should be in the file tss-prediction-comparison and client-side-interface-prototype.
 
 `yarn`
 
