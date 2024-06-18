@@ -1,3 +1,4 @@
+### 1. Visualization tool 
 ### 2. Ideas for visualization:
 #### **Graph with intensity value:**
   - can be taken directly from the .wig file
