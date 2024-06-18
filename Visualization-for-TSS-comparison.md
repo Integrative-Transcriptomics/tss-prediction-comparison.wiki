@@ -10,8 +10,8 @@
   - vertical lines indicate TSSs
   - bins might visualize TSSs better from a user perspective
   - Issues: 
-    - How to scale the graph? What if the user wants to look at say a 1000 bases at time?
-    -> Zooming in and out cant change the number of bins too much because then we would end up with the graph above  
+    - How to scale the graph? What if the user wants to look at say a 1000 bases at time?  
+    -> Zooming in and out cant change the number of bins too much because then we would end up with the graph above   
     -> instead more values should make up one bin the more zoomed out the graph is  
 
 ![image](https://github.com/Integrative-Transcriptomics/tss-prediction-comparison/assets/148348284/41aaa568-f867-4356-b876-ce3b2228e37a)
