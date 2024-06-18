@@ -17,6 +17,10 @@
 
 ![image](https://github.com/Integrative-Transcriptomics/tss-prediction-comparison/assets/148348284/41aaa568-f867-4356-b876-ce3b2228e37a)
 #### **Venn diagram:**
+  - first type of venn diagram:
+
+![image](https://github.com/Integrative-Transcriptomics/tss-prediction-comparison/assets/148348284/e6ba06da-ba46-4430-ae93-19ca4dd7cbc8)
+
 #### **our TSS comparison vs. TSSpredator Graph:**
   - Graph with complete sequence and TSSs of TSSpredator and our TSSs in different colors for direct comparison  
 
