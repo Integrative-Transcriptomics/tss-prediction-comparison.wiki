@@ -1,4 +1,4 @@
-**Ideas for visualization:**
+### 2. Ideas for visualization:
 - **Graph with intensity value:**
   - can be taken directly from the .wig file
   - Issue: 
@@ -10,3 +10,4 @@
   - Issues: 
   - How to scale the graph? What if the user wants to look at say a 1000 bases at time?
 ![image](https://github.com/Integrative-Transcriptomics/tss-prediction-comparison/assets/148348284/41aaa568-f867-4356-b876-ce3b2228e37a)
+- **Venn diagram:**
