@@ -7,10 +7,5 @@ In the paper on TSSpredator, the authors presented the results of the program ap
 * antisense TSS: lies at most 100 bp upstream/downstream of the start/end of a gene to which the TSS is in antisense orientation
 * other: TSSs that didnt match the criteria of any of the groups
 
-Problems:
-* Does the distribution of TSS classes differ significantly in other species
-* how important is it to distinguish between secondary and primary TSS?
-* a TSS needs to fulfill certain conditions to be qualified as an asTSS for a gene. I couldnt find out what exactly those conditions were plus it could be difficult to check if they are met.
-
 further characterisation of the groups:
-* expression level of the corresponding gene: you could sum up all the values of the TSSs from the wiggle files to determine the percentage with which the different groups appear. This might indicate the expression level of the genes.
+* expression level of the corresponding gene: you could sum up all the values of the sites that are about 10 bp downstream of a possible TSS from the wiggle files to determine the percentage with which the different groups appear.
