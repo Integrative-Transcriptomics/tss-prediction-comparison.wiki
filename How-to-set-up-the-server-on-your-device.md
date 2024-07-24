@@ -47,8 +47,8 @@ Activate the virtual environment and then in the the tss-prediction-comparison d
 ## 4. Launch server
 
 The backend server can be launched using the command 
-`flask --app app/server.py`
-run in the the tss-prediction-comparison directory, after activating the virtual environment.
+`flask --app app/server.py run`
+in the the tss-prediction-comparison directory, after activating the virtual environment.
 
 # Combined
 The full server (backend and frontend) can be launched using yarn by running 
